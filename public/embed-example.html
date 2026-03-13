@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejemplo de Embed - El Escuchante</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 40px 20px;
+      line-height: 1.6;
+    }
+    h1 { color: #0f172a; }
+    .demo-site {
+      background: #f1f5f9;
+      padding: 30px;
+      border-radius: 12px;
+      margin: 30px 0;
+    }
+    code {
+      background: #e2e8f0;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-family: monospace;
+    }
+    pre {
+      background: #1e293b;
+      color: #e2e8f0;
+      padding: 20px;
+      border-radius: 8px;
+      overflow-x: auto;
+    }
+    .note {
+      background: #dbeafe;
+      border-left: 4px solid #0ea5e9;
+      padding: 16px;
+      margin: 20px 0;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+  <h1>🧠 El Escuchante - Ejemplo de Embed</h1>
+  
+  <p>Esta es una página de ejemplo que muestra cómo se ve "El Escuchante" embebido en un sitio web.</p>
+  
+  <div class="note">
+    <strong>Nota:</strong> El widget flotante debería aparecer en la esquina inferior derecha de esta página.
+    Haz clic en el botón azul para abrir el chat.
+  </div>
+  
+  <div class="demo-site">
+    <h2>Contenido de ejemplo</h2>
+    <p>Este es un sitio web ficticio donde podrías tener tu blog, tienda online, o cualquier otro contenido.</p>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+  </div>
+  
+  <h2>Código para embeber en tu sitio</h2>
+  
+  <h3>Opción 1: Widget flotante (Recomendado)</h3>
+  <p>Agrega esta línea antes del cierre de <code>&lt;/body&gt;</code>:</p>
+  <pre>&lt;script src="https://tu-app.vercel.app/embed.js"&gt;&lt;/script&gt;</pre>
+  
+  <h3>Opción 2: Personalizar configuración</h3>
+  <pre>&lt;script&gt;
+  window.escuchanteConfig = {
+    position: 'left',    // 'left' o 'right'
+    buttonColor: '#8b5cf6',
+    buttonIcon: '🤔'
+  };
+&lt;/script&gt;
+&lt;script src="https://tu-app.vercel.app/embed.js"&gt;&lt;/script&gt;</pre>
+
+  <h3>Opción 3: Iframe directo</h3>
+  <pre>&lt;iframe 
+  src="https://tu-app.vercel.app" 
+  width="100%" 
+  height="600px" 
+  frameborder="0"
+  style="border-radius: 12px;"
+&gt;&lt;/iframe&gt;</pre>
+  
+  <!-- Aquí se cargaría el embed.js si estuviera en producción -->
+  <!-- <script src="./embed.js"></script> -->
+  
+</body>
+</html>

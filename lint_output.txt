@@ -1,0 +1,11 @@
+﻿
+> el-escuchante-chat@0.1.0 lint
+> eslint
+
+
+C:\Users\User\.gemini\antigravity\scratch\el-escuchante-chat\src\components\Chat.tsx
+  49:19  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  49:88  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+
+Ô£û 2 problems (2 errors, 0 warnings)
+

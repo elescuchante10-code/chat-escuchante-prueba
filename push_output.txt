@@ -1,0 +1,91 @@
+﻿git : git: 
+'credential-manager-core' is 
+not a git command. See 'git 
+--help'.
+En línea: 1 Carácter: 1
++ git push -u origin main 
+--force 2>&1 | Out-File 
+-Encoding utf8 push_o ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~
+    + CategoryInfo          : 
+    NotSpecified: (git: 'cre  
+  dentia...e 'git --help'.:   
+ String) [], RemoteExcepti    
+on
+    + FullyQualifiedErrorId : 
+    NativeCommandError
+ 
+remote: error: GH013: 
+Repository rule violations 
+found for refs/heads/main.    
+    
+remote: 
+remote: - GITHUB PUSH 
+PROTECTION        
+remote:   ÔÇöÔÇöÔÇöÔÇöÔÇöÔÇöÔÇ
+öÔÇöÔÇöÔÇöÔÇöÔÇöÔÇöÔÇöÔÇöÔÇöÔÇ
+öÔÇöÔÇöÔÇöÔÇöÔÇöÔÇöÔÇöÔÇöÔÇöÔÇ
+öÔÇöÔÇöÔÇöÔÇöÔÇöÔÇöÔÇöÔÇöÔÇöÔÇ
+öÔÇöÔÇöÔÇöÔÇö        
+remote:     Resolve the 
+following violations before 
+pushing again        
+remote: 
+remote:     - Push cannot 
+contain secrets        
+remote: 
+remote:             
+remote:      (?) Learn how to 
+resolve a blocked push        
+remote:      https://docs.gith
+ub.com/code-security/secret-sc
+anning/working-with-secret-sca
+nning-and-push-protection/work
+ing-with-push-protection-from-
+the-command-line#resolving-a-b
+locked-push        
+remote:             
+remote:             
+remote:       ÔÇöÔÇö OpenAI 
+API Key ÔÇöÔÇöÔÇöÔÇöÔÇöÔÇöÔÇöÔ
+ÇöÔÇöÔÇöÔÇöÔÇöÔÇöÔÇöÔÇöÔÇöÔÇöÔ
+ÇöÔÇöÔÇöÔÇöÔÇöÔÇöÔÇöÔÇöÔÇöÔÇöÔ
+ÇöÔÇöÔÇöÔÇöÔÇöÔÇöÔÇöÔÇöÔÇö    
+    
+remote:        locations:     
+   
+remote:          - commit: 9da
+ef62efa210218a739df40f37bb44d4
+799f8d1        
+remote:            path: 
+DEPLOY.md:15        
+remote:          - commit: 9da
+ef62efa210218a739df40f37bb44d4
+799f8d1        
+remote:            path: 
+PROJECT.md:65        
+remote:             
+remote:        (?) To push, 
+remove secret from commit(s) 
+or follow this URL to allow 
+the secret.        
+remote:        https://github.
+com/elescuchante10-code/chat-e
+scuchante-prueba/security/secr
+et-scanning/unblock-secret/3At
+MUZvld7yn6F0XKxaFhZ20Yv0      
+  
+remote:             
+remote: 
+remote: 
+To https://github.com/elescuch
+ante10-code/chat-escuchante-pr
+ueba.git
+ ! [remote rejected] main -> 
+main (push declined due to 
+repository rule violations)
+error: failed to push some 
+refs to 'https://github.com/el
+escuchante10-code/chat-escucha
+nte-prueba.git'
